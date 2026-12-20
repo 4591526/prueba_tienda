@@ -7,4 +7,4 @@ st.set_page_config(
 )
 
 # ENCABEZADO
-st.image()
+st.image("logo_blanco.png", width=1000)
