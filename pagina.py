@@ -7,4 +7,6 @@ st.set_page_config(
 )
 
 # ENCABEZADO
-st.image("logo_blanco.png", width=1000)
+col1, col2, col3 = st.columns([1, 3, 1])
+with col2:
+    st.image("logo_blanco.png")
